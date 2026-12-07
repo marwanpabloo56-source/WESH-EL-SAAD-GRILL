@@ -405,14 +405,39 @@ footer{margin-top:34px;padding:26px 0 30px;border-top:1px solid var(--line);back
           <button class="add" onclick="add('w9')">أضف للسلة +</button>
         </div>
       </article>
-    </div>
-    <div class="rows">
-      <div class="row"><div><div class="row-name">سلطة طحينة</div><div class="row-desc">طحينة بالليمون</div></div>
-        <div class="row-right"><div class="price">25 <small>ج.م</small></div><button class="mini-add" onclick="add('w10')">+</button></div></div>
-      <div class="row"><div><div class="row-name">عيش بلدي</div><div class="row-desc">طازة من الفرن</div></div>
-        <div class="row-right"><div class="price">5 <small>ج.م</small></div><button class="mini-add" onclick="add('w11')">+</button></div></div>
-      <div class="row"><div><div class="row-name">كولا</div><div class="row-desc">مثلجة</div></div>
-        <div class="row-right"><div class="price">15 <small>ج.م</small></div><button class="mini-add" onclick="add('w12')">+</button></div></div>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="w10" alt="سلطة طحينة" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">سلطة طحينة</div><div class="price">25 <small>ج.م</small></div></div>
+          <p class="card-desc">طحينة بالليمون</p>
+          <button class="add" onclick="add('w10')">أضف للسلة +</button>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="w11" alt="عيش بلدي" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">عيش بلدي</div><div class="price">5 <small>ج.م</small></div></div>
+          <p class="card-desc">طازة من الفرن</p>
+          <button class="add" onclick="add('w11')">أضف للسلة +</button>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="w12" alt="كولا" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">كولا</div><div class="price">15 <small>ج.م</small></div></div>
+          <p class="card-desc">مثلجة</p>
+          <button class="add" onclick="add('w12')">أضف للسلة +</button>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -468,7 +493,7 @@ footer{margin-top:34px;padding:26px 0 30px;border-top:1px solid var(--line);back
 
 <script>
 const WA="201150999769";
-const ITEMS={"w1": {"n": "كفتة مشوية (ربع كيلو)", "p": 110, "i": "w1"}, "w2": {"n": "كباب لحم (ربع كيلو)", "p": 140, "i": "w2"}, "w3": {"n": "شيش طاووق (ربع كيلو)", "p": 110, "i": "w3"}, "w4": {"n": "ريش ضاني (ربع كيلو)", "p": 160, "i": "w4"}, "w5": {"n": "حمام مشوي", "p": 130, "i": "w5"}, "w6": {"n": "فرخة مشوية (نص)", "p": 180, "i": "w6"}, "w7": {"n": "طرب", "p": 120, "i": "w7"}, "w8": {"n": "ممبار", "p": 90, "i": "w8"}, "w9": {"n": "كفتة داوود باشا", "p": 150, "i": "w9"}, "w10": {"n": "سلطة طحينة", "p": 25, "i": ""}, "w11": {"n": "عيش بلدي", "p": 5, "i": ""}, "w12": {"n": "كولا", "p": 15, "i": ""}};
+const ITEMS={"w1": {"n": "كفتة مشوية (ربع كيلو)", "p": 110, "i": "w1"}, "w2": {"n": "كباب لحم (ربع كيلو)", "p": 140, "i": "w2"}, "w3": {"n": "شيش طاووق (ربع كيلو)", "p": 110, "i": "w3"}, "w4": {"n": "ريش ضاني (ربع كيلو)", "p": 160, "i": "w4"}, "w5": {"n": "حمام مشوي", "p": 130, "i": "w5"}, "w6": {"n": "فرخة مشوية (نص)", "p": 180, "i": "w6"}, "w7": {"n": "طرب", "p": 120, "i": "w7"}, "w8": {"n": "ممبار", "p": 90, "i": "w8"}, "w9": {"n": "كفتة داوود باشا", "p": 150, "i": "w9"}, "w10": {"n": "سلطة طحينة", "p": 25, "i": "w10"}, "w11": {"n": "عيش بلدي", "p": 5, "i": "w11"}, "w12": {"n": "كولا", "p": 15, "i": "w12"}};
 const cart={};
 const fmt=n=>n.toLocaleString('en-US')+" ج.م";
 
